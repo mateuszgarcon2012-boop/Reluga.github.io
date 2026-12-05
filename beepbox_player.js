@@ -43,6 +43,7 @@ var beepbox = (function (exports) {
         { name: "Dumb", realName: "Originally named, currently named, and will always be named 'dumb.'", flags: [true, false, false, false, false, true, true, true, true, false, false, true] },
         { name: "No Dabbing", realName: "A scale which originated from Modbox. Used often by Lognes.", flags:[true, true, false, true, true, true, true, true, true, false, true, false] },
         { name: "Test Scale", realName: "**t", flags: [true, true, false, false, false, true, true, false, false, true, true, false] },
+        { name: "Egyptian", realName: "dunno", flags: [true, true, false, false, true, true, false, true, true, false, true, false] },
         { name: "Whole Tone", realName: "The 'whole tone' scale is built entirely of tritones, making for some  unpleasant sounds. Only use if you know what you're doing!", flags: [true, false, true, false, true, false, true, false, true, false, true, false] },
         { name: "Chromatic (Free)", realName: "Allows for any combination of notes. Be careful of dissonance!", flags: [true, true, true, true, true, true, true, true, true, true, true, true] },
         { name: "Custom Scale...", realName: ".", flags:[true, false, true, true, false, true, true, true, true, true, true, false] },
